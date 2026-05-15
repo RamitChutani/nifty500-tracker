@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual env
+.venv
+uv.lock
+
+# Temporary folders created by the app
+temp_uploads/
+
+# Large data files (optional but recommended)
+data/raw/*.csv
+
+# Cached files
+__pycache__/
+*.pyc
+
+# Streamlit secrets (never commit)
+.streamlit/secrets.toml
